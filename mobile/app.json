@@ -1,0 +1,93 @@
+{
+  "expo": {
+    "name": "SmartDrobe",
+    "slug": "smartdrobe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smartdrobe.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SmartDrobe needs camera access to photograph your clothing items",
+        "NSPhotoLibraryUsageDescription": "SmartDrobe needs photo library access to import your clothing photos",
+        "NSPhotoLibraryAddUsageDescription": "SmartDrobe needs permission to save virtual try-on photos to your gallery",
+        "NSLocationWhenInUseUsageDescription": "SmartDrobe uses your location to suggest weather-appropriate outfits"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#0D0D1A"
+      },
+      "package": "com.smartdrobe.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "SmartDrobe needs access to your photos to import clothing items",
+          "cameraPermission": "SmartDrobe needs camera access to photograph clothing items"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "SmartDrobe needs access to your photos to import and save clothing items",
+          "savePhotosPermission": "SmartDrobe needs permission to save virtual try-on photos to your gallery"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "SmartDrobe uses your location for weather-based outfit suggestions"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#7C5CBF"
+        }
+      ],
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-sharing",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#0D0D1A"
+        }
+      ]
+    ],
+    "scheme": "smartdrobe",
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "your-eas-project-id"
+      }
+    }
+  }
+}

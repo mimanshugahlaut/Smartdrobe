@@ -1,0 +1,42 @@
+# YOLOv8 Dataset Configuration — SmartDrobe Garment Detector
+# Fashionpedia (CC BY 4.0) + Open Images V7 Fashion Subset (CC BY 4.0)
+#
+# This file is referenced by train_detector.py
+
+path:  ../data            # Root data directory (relative to configs/)
+train: fashionpedia/images/train
+val:   fashionpedia/images/val
+# note: no test split — Fashionpedia HuggingFace only provides train + val
+
+# Number of classes
+nc: 27
+
+# Class names (Fashionpedia taxonomy)
+names:
+  0: shirt
+  1: t-shirt
+  2: sweater
+  3: jacket
+  4: coat
+  5: vest
+  6: dress
+  7: skirt
+  8: trousers
+  9: jeans
+  10: shorts
+  11: leggings
+  12: jumpsuit
+  13: cape
+  14: glasses
+  15: hat
+  16: sock
+  17: glove
+  18: belt
+  19: leg_warmer
+  20: tights
+  21: shoe
+  22: boot
+  23: bra
+  24: underwear
+  25: headband
+  26: bag

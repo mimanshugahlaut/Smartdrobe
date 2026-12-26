@@ -1,0 +1,95 @@
+# ── Environment & Secrets ────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.mobileprovision
+
+# ── Node / Expo / React Native ───────────────────────────────────────────────
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.*
+
+# Generated native folders & artifacts
+mobile/ios/
+mobile/android/
+ios/
+android/
+.kotlin/
+*.orig.*
+*.apk
+*.aab
+*.ipa
+
+# ── Python / FastAPI ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── ML Datasets, Training Artifacts & Weights ────────────────────────────────
+training/data/
+training/runs/
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.tflite
+*.safetensors
+*.parquet
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Preserve empty weights directory
+!backend/app/ml/weights/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ── Logs & Temporary Files ───────────────────────────────────────────────────
+*.log
+tmp/
+temp/
+
+# ── OS & Editor Files ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Local AI / Tool Config ───────────────────────────────────────────────────
+.claude/
+mobile/CLAUDE.md
+mobile/AGENTS.md
